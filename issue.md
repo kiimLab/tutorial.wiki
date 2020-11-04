@@ -15,6 +15,6 @@
 - Assignees：担当者を明確にできます．
 - Label：分類ができます．`例：bug`
 - Project：Projectへ追加できます．ToDoリストへの追加が必要な時など．
-- Milestone：期日を設定できます．使う場合はissueを立てる前にMilestonesを作成が必要です． 
+- Milestone：期日を設定できます．使う場合はissueを立てる前にMilestonesの作成が必要です． 
 
 
